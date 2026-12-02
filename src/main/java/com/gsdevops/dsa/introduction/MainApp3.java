@@ -1,3 +1,6 @@
+/**
+ * In the code below: there are 17 operations
+ */
 package com.gsdevops.dsa.introduction;
 
 public class MainApp3 {
