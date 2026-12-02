@@ -9,7 +9,7 @@ public class MainApp3 {
     }
 
     static void printNumbers() {
-        for (int i = 1; i <= 5; i++) {
+        for (int i = 1; i <= 100; i = i * 2) {
             System.out.println(i);
         }
     }
