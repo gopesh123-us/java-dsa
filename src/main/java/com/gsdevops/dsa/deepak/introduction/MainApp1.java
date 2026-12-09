@@ -2,7 +2,7 @@
  * No of operations are 4 - this is what is counted
  * The statement that executes at runtime.
  */
-package com.gsdevops.dsa.introduction;
+package com.gsdevops.dsa.deepak.introduction;
 
 public class MainApp1 {
 

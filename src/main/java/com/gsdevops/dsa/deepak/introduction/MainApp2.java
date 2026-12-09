@@ -1,4 +1,4 @@
-package com.gsdevops.dsa.introduction;
+package com.gsdevops.dsa.deepak.introduction;
 
 public class MainApp2 {
     static void main() {
