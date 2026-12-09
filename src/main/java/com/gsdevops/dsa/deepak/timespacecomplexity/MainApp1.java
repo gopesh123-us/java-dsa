@@ -1,4 +1,4 @@
-package com.gsdevops.dsa.pratik.timecomplexity;
+package com.gsdevops.dsa.deepak.timespacecomplexity;
 
 // This is independent of n
 public class MainApp1 {
