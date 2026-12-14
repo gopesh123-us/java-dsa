@@ -23,21 +23,26 @@ public class FindPrimes {
         System.out.println("Total prime numbers: " + primes.size());
     }
 
+    public static Boolean isPrime(Integer number) {
+        Boolean isPrime = true;
+        if (number > 2) {
+            for (int i = 2; i < number; i++) {
+                if (number % i == 0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+        }
+        return isPrime;
+    }
     public static ArrayList<Integer> findPrimes(Integer start, Integer end) {
         ArrayList<Integer> listPrimes = new ArrayList<Integer>();
         for (int num = start; num <= end; num++) {
-            Boolean isPrime = true;
-            for (int j = 2; j < num; j++) {
-                if (num >= 2) {
-                    if (num % j == 0) {
-                        isPrime = false;
-                        break;
-                    }
-                }
-            }
-            if (isPrime) {
+            Boolean result = isPrime(num);
+            if (result) {
                 listPrimes.add(num);
             }
+
         }
 
         return listPrimes;
